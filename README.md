@@ -156,7 +156,7 @@ AUTHOR
 --------------------------------------------------
 
 GitHub Repository:
-https://github.com/nishikant5158/chalboo
+https://github.com/Aditya121raj/xyz
 
 --------------------------------------------------
 SUPPORT
